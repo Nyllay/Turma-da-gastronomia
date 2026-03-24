@@ -1,0 +1,169 @@
+ /* CSS - Estilo Baseado no Recanto da Peixada */
+        :root {
+            --verde-principal: #2d5a27; /* Verde característico do Recanto */
+            --laranja-destaque: #e67e22;
+            --bege-fundo: #f9f9f9;
+            --texto-escuro: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bege-fundo);
+            color: var(--texto-escuro);
+        }
+
+        /* Menu de Navegação */
+        header {
+            background-color: #fff;
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--verde-principal);
+            text-transform: uppercase;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+            margin: 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--texto-escuro);
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--verde-principal);
+        }
+
+        /* Banner Principal */
+        .hero {
+            height: 400px;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        /* Galeria de Pratos (Cards) */
+        .container {
+            padding: 50px 10%;
+        }
+
+        .section-title {
+            text-align: center;
+            color: var(--verde-principal);
+            margin-bottom: 40px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: var(--verde-principal);
+            color: white;
+            text-align: center;
+            padding: 40px 10%;
+            margin-top: 50px;
+        }
+
+        .btn-reserva {
+            background-color: var(--laranja-destaque);
+            color: white;
+            padding: 10px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+      /* Container principal que define o tamanho da área visível */
+.hero-container {
+    width: 100%;
+    height: 600px; /* Aumentamos para cobrir a parte cinza */
+    overflow: hidden;
+    position: relative;
+    background-color: #333; /* Fundo de segurança */
+}
+
+/* O "trilho" onde as imagens ficam uma ao lado da outra */
+.slider {
+    display: flex;
+    width: 300%; /* 100% para cada uma das 3 imagens */
+    height: 100%;
+    transition: transform 1s cubic-bezier(0.45, 0, 0.55, 1);
+}
+
+/* Cada slide individual */
+.slide {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+/* Garante que o texto fique legível sobre as fotos */
+.hero-content {
+    color: white;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.3); /* Sombra suave atrás do texto */
+    padding: 40px;
+    border-radius: 15px;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
